@@ -18,6 +18,9 @@ https://pentest-tools.com/website-vulnerability-scanning/xss-scanner-online <p>
 ## Privacidade:
 https://onionshare.org <p>
 
+## Criptografia:
+https://md5decrypt.net/en <p>
+
 ## Educativo:
 https://book.hacktricks.xyz/welcome/readme <p>
 https://cloud.hacktricks.xyz/pentesting-cloud/kubernetes-pentesting <p>
