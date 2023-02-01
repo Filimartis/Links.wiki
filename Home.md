@@ -40,3 +40,4 @@ https://gohacking.com.br <p>
 https://source.android.com/security/apksigning/v2?hl=pt-br#verification <p>
 WP Scan https://wpscan.com/wordpress-security-scanner <p>
 Derrotando a fixação de certificados Android com Frida https://httptoolkit.com/blog/frida-certificate-pinning/ <p>
+https://academiaclavis.com.br <p>
