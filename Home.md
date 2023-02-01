@@ -11,6 +11,9 @@ https://www.virustotal.com/gui/home/upload
 ## Scan:
 https://www.acunetix.com <p>
 
+## Privacidade:
+https://onionshare.org <p>
+
 ## Educativo:
 https://book.hacktricks.xyz/welcome/readme <p>
 https://cloud.hacktricks.xyz/pentesting-cloud/kubernetes-pentesting <p>
