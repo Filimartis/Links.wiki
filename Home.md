@@ -7,6 +7,7 @@ https://tails.boum.org
 ## Ferramenta:
 https://nmap.org <p>
 https://www.virustotal.com/gui/home/upload
+https://emkei.cz <p>
 
 ## Scan:
 https://www.acunetix.com <p>
