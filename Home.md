@@ -12,7 +12,7 @@ https://github.com/1N3/IntruderPayloads <p>
 https://www.4devs.com.br <p>
 https://account.shodan.io/login <p>
 Metadados https://exif.tools <p>
-Identificador de Hash https://hashes.com/en/tools/hash_identifier <p>
+
 
 ## Scan:
 https://www.acunetix.com <p>
@@ -21,8 +21,9 @@ https://pentest-tools.com/website-vulnerability-scanning/xss-scanner-online <p>
 ## Privacidade:
 https://onionshare.org <p>
 
-## Criptografia:
+## Criptografia/Encode:
 https://md5decrypt.net/en <p>
+Identificador de Hash https://hashes.com/en/tools/hash_identifier <p>
 
 ## Educativo:
 https://book.hacktricks.xyz/welcome/readme <p>
