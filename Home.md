@@ -17,6 +17,7 @@ Metadados https://exif.tools <p>
 ## Scan:
 https://www.acunetix.com <p>
 https://pentest-tools.com/website-vulnerability-scanning/xss-scanner-online <p>
+WP Scan https://github.com/wpscanteam/wpscan <p>
 
 ## Privacidade:
 https://onionshare.org <p>
