@@ -5,7 +5,8 @@ https://github.com/danielmiessler/SecLists
 https://tails.boum.org
 
 ## Ferramenta:
-https://nmap.org
+https://nmap.org <p>
+https://www.virustotal.com/gui/home/upload
 
 ## Educativo:
 https://book.hacktricks.xyz/welcome/readme <p>
