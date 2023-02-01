@@ -12,6 +12,7 @@ https://github.com/1N3/IntruderPayloads <p>
 https://www.4devs.com.br <p>
 https://account.shodan.io/login <p>
 Metadados https://exif.tools <p>
+Identificador de Hash https://hashes.com/en/tools/hash_identifier <p>
 
 ## Scan:
 https://www.acunetix.com <p>
