@@ -11,6 +11,7 @@ https://emkei.cz <p>
 https://github.com/1N3/IntruderPayloads <p>
 https://www.4devs.com.br <p>
 https://account.shodan.io/login <p>
+https://exif.tools [Metadados] <p>
 
 ## Scan:
 https://www.acunetix.com <p>
