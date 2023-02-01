@@ -6,3 +6,6 @@ https://tails.boum.org
 
 ## Ferramenta:
 https://nmap.org
+
+## Educativo:
+https://book.hacktricks.xyz/welcome/readme
