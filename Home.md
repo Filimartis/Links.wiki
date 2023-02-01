@@ -22,7 +22,7 @@ WP Scan https://github.com/wpscanteam/wpscan <p>
 Nuclei https://nuclei.projectdiscovery.io/nuclei/get-started <p>
 
 ## Privacidade:
-https://onionshare.org <p>
+Compartilhamento de arquivos https://onionshare.org <p>
 
 ## Criptografia/Encode:
 https://md5decrypt.net/en <p>
