@@ -3,6 +3,7 @@ https://github.com/danielmiessler/SecLists
 
 ## SO:
 https://tails.boum.org
+Pentest Mobile, Mobexler https://mobexler.com <p>
 
 ## Ferramenta:
 https://nmap.org <p>
