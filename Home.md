@@ -11,6 +11,7 @@ https://emkei.cz <p>
 
 ## Scan:
 https://www.acunetix.com <p>
+https://pentest-tools.com/website-vulnerability-scanning/xss-scanner-online <p>
 
 ## Privacidade:
 https://onionshare.org <p>
