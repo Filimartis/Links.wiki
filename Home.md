@@ -8,6 +8,9 @@ https://tails.boum.org
 https://nmap.org <p>
 https://www.virustotal.com/gui/home/upload
 
+## Scan:
+https://www.acunetix.com <p>
+
 ## Educativo:
 https://book.hacktricks.xyz/welcome/readme <p>
 https://cloud.hacktricks.xyz/pentesting-cloud/kubernetes-pentesting <p>
