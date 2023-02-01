@@ -24,6 +24,7 @@ https://onionshare.org <p>
 ## Criptografia/Encode:
 https://md5decrypt.net/en <p>
 Identificador de Hash https://hashes.com/en/tools/hash_identifier <p>
+Identificador de Hash https://www.tunnelsup.com/hash-analyzer <p>
 
 ## Educativo:
 https://book.hacktricks.xyz/welcome/readme <p>
