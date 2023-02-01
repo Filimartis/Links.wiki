@@ -8,6 +8,7 @@ https://tails.boum.org
 https://nmap.org <p>
 https://www.virustotal.com/gui/home/upload <p>
 https://emkei.cz <p>
+https://github.com/1N3/IntruderPayloads <p>
 
 ## Scan:
 https://www.acunetix.com <p>
