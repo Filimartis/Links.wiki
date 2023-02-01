@@ -8,4 +8,5 @@ https://tails.boum.org
 https://nmap.org
 
 ## Educativo:
+https://trelis24.github.io
 https://book.hacktricks.xyz/welcome/readme
