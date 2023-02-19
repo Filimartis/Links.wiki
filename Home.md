@@ -45,3 +45,6 @@ Pentesting aplicativos iOS sem jailbreak https://medium.com/securing/pentesting-
 
 ## E-mail:
 E-mail descartável: https://temp-mail.org
+
+## Gerenciador de senhas:
+https://bitwarden.com/
